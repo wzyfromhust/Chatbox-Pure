@@ -78,23 +78,23 @@ Chatbox Pure is a minimal version based on the open-source Chatbox project. **Al
 ## 🛠️ Installation & Usage
 
 1. Clone this repo
-   ```bash
+```bash
    git clone https://github.com/wzyfromhust/Chatbox-Pure.git
    cd Chatbox-Pure
-   ```
+```
 2. Install dependencies
-   ```bash
-   npm install
-   ```
+```bash
+npm install
+```
 3. Start development mode
-   ```bash
-   npm run dev
-   ```
+```bash
+npm run dev
+```
 4. Build for production (multi-platform)
-   ```bash
+```bash
    npm run build
    # or npm run dist
-   ```
+```
 
 ## 🙏 Acknowledgement
 
